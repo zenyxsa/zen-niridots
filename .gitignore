@@ -196,3 +196,18 @@ assets/images/mascot/PROMPTS.md
 # via the optional pack (`setup extras`); this repo ships only the manifest
 assets/images/mascot/inir-mascot-*.png
 assets/images/mascot/inir-mascot-*.gif
+
+# Additional local secrets / credentials
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+# Common local build and test artifacts
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+*.core
+core
